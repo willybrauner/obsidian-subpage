@@ -1,0 +1,30 @@
+.subpage-suggestion {
+	padding: 4px 8px;
+}
+
+.subpage-hint {
+	color: var(--text-muted);
+	font-style: italic;
+}
+
+.subpage-item {
+	display: flex;
+	align-items: baseline;
+	gap: 4px;
+}
+
+.subpage-label {
+	color: var(--text-muted);
+	font-size: 0.9em;
+}
+
+.subpage-slug {
+	color: var(--text-faint);
+	font-size: 0.85em;
+	font-family: var(--font-monospace);
+}
+
+.subpage-modal-input {
+	width: 100%;
+	margin: 8px 0 12px;
+}
